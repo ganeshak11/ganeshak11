@@ -98,8 +98,6 @@ Everything is written from real projects, experiments or mistakes. **[All posts 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111114?style=for-the-badge&logo=linkedin&logoColor=F21D43)](https://linkedin.com/in/ganeshangadi1301)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111114?style=for-the-badge&logo=vercel&logoColor=F21D43)](https://ganeshangadi.online)
 
-<a href="https://discord.com/users/1376903971725250621"><img src="https://lanyard.cnrad.dev/api/1376903971725250621?theme=dark&bg=0A0A0D&borderRadius=18px" alt="Discord status" /></a>
-
 <br/>
 
 ![Profile views](https://komarev.com/ghpvc/?username=ganeshak11&color=F21D43&style=flat-square&label=PROFILE+VIEWS&labelColor=111114)
