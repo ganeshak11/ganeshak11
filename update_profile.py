@@ -158,8 +158,8 @@ def generate_svg(uptime, stats):
 
     status = "\n    ".join([
         kv(60, 252, "Status", "Active", "hot"),
-        kv(60, 276, "Memory", "4.1 / 5.7 GiB"),
-        kv(60, 300, "Disk", "176 / 468 GiB"),
+        kv(60, 276, "Memory", "Reserved for Few"),
+        kv(60, 300, "Disk", "Full, yet Empty"),
         kv(60, 324, "Phone", "linked over Tailscale"),
     ])
     infra = "\n    ".join([
