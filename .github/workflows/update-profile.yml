@@ -23,19 +23,22 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Generate Dynamic SVG
+      - name: Build both themes
+        run: python build.py all
+
+      - name: Fresh numbers on the terminal cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python update_profile.py
+        run: python build.py terminal
 
       - name: Commit and push changes
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add terminal.svg
+          git add themes README.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: update profile metrics [skip ci]"
-            git pull --rebase origin main && git push
+            for try in 1 2 3 4 5; do git pull --rebase origin main && git push && exit 0; sleep $((try * 3)); done; exit 1
           else
             echo "No changes to commit"
           fi

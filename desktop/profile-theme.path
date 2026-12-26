@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch the desktop's theme for the GitHub profile
+
+[Path]
+PathChanged=%E/plasmarc
+
+[Install]
+WantedBy=default.target

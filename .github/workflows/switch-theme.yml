@@ -1,0 +1,44 @@
+name: Switch theme
+
+# The button: Actions > Switch theme > Run workflow. The laptop presses the same one when its own
+# theme changes (desktop/). Nothing goes back to the laptop from here.
+run-name: Switch to ${{ inputs.theme }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: Theme for the profile
+        type: choice
+        required: true
+        options: [frost, ivory]
+
+permissions:
+  contents: write
+
+concurrency:               # one at a time, and the last one asked for wins
+  group: switch-theme
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Put the theme on
+        env:
+          THEME: ${{ inputs.theme }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3 4 5; do          # again from the newest state if another job pushed meanwhile
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 build.py switch "$THEME"
+            git add theme README.md
+            if git diff --cached --quiet; then echo "$THEME is already on"; exit 0; fi
+            git commit -qm "chore: switch profile to $THEME [skip ci]"
+            git push -q origin HEAD:main && exit 0
+            sleep $((try * 3))
+          done
+          exit 1

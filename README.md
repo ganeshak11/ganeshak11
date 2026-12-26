@@ -1,6 +1,7 @@
+<!-- Made by build.py from README.template.md: edit that one, changes here are overwritten. -->
 <div align="center">
 
-<img src="banner.svg" alt="Ganesh Angadi: systems engineer, distributed systems, cloud and DevOps" width="100%" />
+<img src="themes/frost/banner.svg" alt="Ganesh Angadi: systems engineer, distributed systems, cloud and DevOps" width="100%" />
 
 <br/>
 
@@ -14,7 +15,7 @@
 
 <br/>
 
-<img src="assets/cards/head-01.svg" alt="01 · whoami · About me" width="100%" />
+<img src="themes/frost/head-01.svg" alt="01 · whoami · About me" width="100%" />
 
 I'm a systems engineer working on distributed systems, cloud, networking and DevOps. Most of my time goes into
 **[Fortis](https://github.com/Fortis-OS/fortis-ecosystem)**: a Rust agent and PAM module on the laptop, a Kotlin app on
@@ -22,13 +23,13 @@ the phone, and a written security spec the code has to follow. Before that I bui
 most recently I was the founding software engineer intern at Kridtech. On the side I made my own KDE theme,
 [Frost](https://github.com/ganeshak11/frost), which this page is dressed in. Mostly, I code for fun.
 
-<img src="terminal.svg" alt="ganesh@frost: system, specs and GitHub numbers, updated every six hours" width="100%" />
+<img src="themes/frost/terminal.svg" alt="ganesh@frost: system, specs and GitHub numbers, updated every six hours" width="100%" />
 
 <br/>
 
-<img src="assets/cards/head-02.svg" alt="02 · Fortis Ecosystem" width="100%" />
+<img src="themes/frost/head-02.svg" alt="02 · Fortis Ecosystem" width="100%" />
 
-<a href="https://github.com/Fortis-OS/fortis-ecosystem"><img src="assets/cards/fortis.svg" alt="Fortis Ecosystem: fortis-mobile (Kotlin) talks to fortis-agent (Rust) over Tailscale; vault, autofill, fingerprint sudo, TOTP, laptop remote, phone webcam, encrypted backups" width="100%" /></a>
+<a href="https://github.com/Fortis-OS/fortis-ecosystem"><img src="themes/frost/fortis.svg" alt="Fortis Ecosystem: fortis-mobile (Kotlin) talks to fortis-agent (Rust) over Tailscale; vault, autofill, fingerprint sudo, TOTP, laptop remote, phone webcam, encrypted backups" width="100%" /></a>
 
 <p align="center">
   <a href="https://github.com/Fortis-OS/fortis-ecosystem"><b>Repository</b></a> ·
@@ -39,25 +40,25 @@ most recently I was the founding software engineer intern at Kridtech. On the si
 
 <br/>
 
-<img src="assets/cards/head-03.svg" alt="03 · Experience" width="100%" />
+<img src="themes/frost/head-03.svg" alt="03 · Experience" width="100%" />
 
-<img src="assets/cards/experience.svg" alt="Founding Software Engineer (Intern) at Vaniger, Kridtech; 1st place, MCP-Based Systems Engineering Hackathon; AI and ML Intern at Artsy Technologies" width="100%" />
-
-<br/>
-
-<img src="assets/cards/head-04.svg" alt="04 · Projects" width="100%" />
-
-<p align="center"><a href="https://github.com/ganeshak11/frost"><img src="assets/cards/project-frost.svg" alt="Frost" width="50%" /></a><a href="https://ganeshangadi.online/blog/fortis-pseudo-os"><img src="assets/cards/project-fortisos.svg" alt="FortisOS" width="50%" /></a><a href="https://github.com/Fortis-Tools"><img src="assets/cards/project-fortis-tools.svg" alt="Fortis-Tools" width="50%" /></a><a href="https://github.com/ganeshak11/MY-suru-BUS"><img src="assets/cards/project-mysurubus.svg" alt="MY(suru) BUS" width="50%" /></a><a href="https://github.com/ganeshak11/mechkeys"><img src="assets/cards/project-mechkeys.svg" alt="mechkeys" width="50%" /></a><a href="https://github.com/ganeshak11/devcard-ganeshak11"><img src="assets/cards/project-devcard.svg" alt="DevCard" width="50%" /></a><a href="https://github.com/Fortis-OS/fortis-observe"><img src="assets/cards/project-fortis-observe.svg" alt="FortisObserve" width="50%" /></a><a href="https://github.com/Fortis-CI/Fortis-CI"><img src="assets/cards/project-fortis-ci.svg" alt="Fortis-CI" width="50%" /></a></p>
+<img src="themes/frost/experience.svg" alt="Founding Software Engineer (Intern) at Vaniger, Kridtech; 1st place, MCP-Based Systems Engineering Hackathon; AI and ML Intern at Artsy Technologies" width="100%" />
 
 <br/>
 
-<img src="assets/cards/head-05.svg" alt="05 · Stack" width="100%" />
+<img src="themes/frost/head-04.svg" alt="04 · Projects" width="100%" />
 
-<img src="assets/cards/stack.svg" alt="Rust, Kotlin, TypeScript, Python, Bash; Linux, PAM, systemd, Tailscale; Docker, Terraform, GCP, AWS; GitHub Actions; Node.js, PostgreSQL, Redis, Neo4j" width="100%" />
+<p align="center"><a href="https://github.com/ganeshak11/frost"><img src="themes/frost/project-frost.svg" alt="Frost" width="50%" /></a><a href="https://ganeshangadi.online/blog/fortis-pseudo-os"><img src="themes/frost/project-fortisos.svg" alt="FortisOS" width="50%" /></a><a href="https://github.com/Fortis-Tools"><img src="themes/frost/project-fortis-tools.svg" alt="Fortis-Tools" width="50%" /></a><a href="https://github.com/ganeshak11/MY-suru-BUS"><img src="themes/frost/project-mysurubus.svg" alt="MY(suru) BUS" width="50%" /></a><a href="https://github.com/ganeshak11/mechkeys"><img src="themes/frost/project-mechkeys.svg" alt="mechkeys" width="50%" /></a><a href="https://github.com/ganeshak11/devcard-ganeshak11"><img src="themes/frost/project-devcard.svg" alt="DevCard" width="50%" /></a><a href="https://github.com/Fortis-OS/fortis-observe"><img src="themes/frost/project-fortis-observe.svg" alt="FortisObserve" width="50%" /></a><a href="https://github.com/Fortis-CI/Fortis-CI"><img src="themes/frost/project-fortis-ci.svg" alt="Fortis-CI" width="50%" /></a></p>
 
 <br/>
 
-<img src="assets/cards/head-06.svg" alt="06 · Writing" width="100%" />
+<img src="themes/frost/head-05.svg" alt="05 · Stack" width="100%" />
+
+<img src="themes/frost/stack.svg" alt="Rust, Kotlin, TypeScript, Python, Bash; Linux, PAM, systemd, Tailscale; Docker, Terraform, GCP, AWS; GitHub Actions; Node.js, PostgreSQL, Redis, Neo4j" width="100%" />
+
+<br/>
+
+<img src="themes/frost/head-06.svg" alt="06 · Writing" width="100%" />
 
 Everything is written from real projects, experiments or mistakes. **[All posts →](https://ganeshangadi.online/blog)**
 
@@ -75,7 +76,7 @@ Everything is written from real projects, experiments or mistakes. **[All posts 
 
 <br/>
 
-<img src="assets/cards/head-07.svg" alt="07 · On GitHub" width="100%" />
+<img src="themes/frost/head-07.svg" alt="07 · On GitHub" width="100%" />
 
 <p align="center">
   <img src="https://github-readme-stats-rho-six-90.vercel.app/api?username=ganeshak11&show_icons=true&bg_color=0A0A0D&title_color=F21D43&text_color=E8E8EE&icon_color=F21D43&border_color=26262C&border_radius=18&count_private=true" height="180" alt="GitHub stats" />
@@ -86,9 +87,9 @@ Everything is written from real projects, experiments or mistakes. **[All posts 
 
 <br/>
 
-<img src="assets/cards/head-08.svg" alt="08 · Get in touch" width="100%" />
+<img src="themes/frost/head-08.svg" alt="08 · Get in touch" width="100%" />
 
-<img src="assets/cards/footer.svg" alt="Infrastructure isn't magic. Open to roles in systems, cloud and DevOps/SRE." width="100%" />
+<img src="themes/frost/footer.svg" alt="Infrastructure isn't magic. Open to roles in systems, cloud and DevOps/SRE." width="100%" />
 
 <div align="center">
 

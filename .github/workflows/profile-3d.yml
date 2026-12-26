@@ -18,15 +18,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: frost-3d.json
+          SETTING_JSON: graph-3d.json            # draws one graph per theme
+      - name: Ivory without colours
+        run: python3 build.py graph
       - name: Commit & Push
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add -A .
+          git add profile-3d-contrib
           if ! git diff --cached --quiet; then
             git commit -m "chore: update 3d contribution graph [skip ci]"
-            git pull --rebase origin main && git push
+            for try in 1 2 3 4 5; do git pull --rebase origin main && git push && exit 0; sleep $((try * 3)); done; exit 1
           else
             echo "No changes to commit"
           fi

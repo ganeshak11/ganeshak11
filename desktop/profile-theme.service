@@ -1,0 +1,15 @@
+[Unit]
+Description=Send the desktop's theme to the GitHub profile
+StartLimitIntervalSec=0
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/share/profile-theme/profile-theme.sh
+# offline, or GitHub doesn't answer: again after 30 s, then less and less often, up to every 15 min
+Restart=on-failure
+RestartSec=30
+RestartSteps=5
+RestartMaxDelaySec=900
+
+[Install]
+WantedBy=default.target
